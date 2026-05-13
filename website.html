@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lovely Professional University</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background: #f5f7fb;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #003366, #00509e);
+      color: white;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd166;
+    }
+
+    .hero {
+      height: 90vh;
+      background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1600&auto=format&fit=crop') no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+    }
+
+    .hero h2 {
+      font-size: 52px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: #ffd166;
+      color: #222;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #ffb703;
+    }
+
+    section {
+      padding: 70px 50px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 36px;
+      color: #003366;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      color: #00509e;
+      margin-bottom: 15px;
+    }
+
+    .stats {
+      background: #003366;
+      color: white;
+    }
+
+    .stats-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stat-box h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      color: #ffd166;
+    }
+
+    footer {
+      background: #001d3d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero h2 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>LPU</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#stats">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Lovely Professional University</h2>
+      <p>Empowering students with global education, innovation, and career opportunities.</p>
+      <a href="#about" class="btn">Explore More</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About LPU</h2>
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1200&auto=format&fit=crop" alt="University Campus" />
+      <div>
+        <p>
+          Lovely Professional University (LPU) is one of India's leading universities, known for its modern campus,
+          quality education, and international exposure. The university offers a wide range of undergraduate,
+          postgraduate, and doctoral programs in engineering, management, design, law, and more.
+        </p>
+        <br />
+        <p>
+          With world-class infrastructure, experienced faculty, and excellent placement records, LPU provides students
+          with the skills and opportunities needed for successful careers.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <h2 class="section-title">Popular Courses</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>B.Tech</h3>
+        <p>Engineering programs with practical learning and industry exposure.</p>
+      </div>
+
+      <div class="card">
+        <h3>MBA</h3>
+        <p>Management education focused on leadership and business skills.</p>
+      </div>
+
+      <div class="card">
+        <h3>Design</h3>
+        <p>Creative programs in fashion, animation, and multimedia design.</p>
+      </div>
+
+      <div class="card">
+        <h3>Law</h3>
+        <p>Professional legal education with moot courts and internships.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" id="stats">
+    <h2 class="section-title" style="color:white;">LPU Achievements</h2>
+    <div class="stats-container">
+      <div class="stat-box">
+        <h2>30K+</h2>
+        <p>Students</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>100+</h2>
+        <p>Programs Offered</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>500+</h2>
+        <p>Recruiting Companies</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>50+</h2>
+        <p>Countries Represented</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Address</h3>
+        <p>Jalandhar - Delhi G.T. Road, Punjab, India</p>
+      </div>
+
+      <div class="card">
+        <h3>Email</h3>
+        <p>admissions@lpu.co.in</p>
+      </div>
+
+      <div class="card">
+        <h3>Phone</h3>
+        <p>+91 1824 517000</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Lovely Professional University | Designed with HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
